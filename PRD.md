@@ -1,4 +1,4 @@
-InsightIQ is an AI-powered Business Analyst and Data Intelligence platform designed to help business owners, entrepreneurs, managers, startups, and organizations understand their business data without requiring technical or data science knowledge.
+Business Intelligence is an AI-powered Business Analyst and Data Intelligence platform designed to help business owners, entrepreneurs, managers, startups, and organizations understand their business data without requiring technical or data science knowledge.
 
 The platform allows users to upload business-related files in multiple formats, including PDF, Excel, CSV, Word documents, and other supported document formats.
 
@@ -34,7 +34,7 @@ Traditional business intelligence tools can require technical knowledge, expensi
 
 Proposed Solution:
 
-InsightIQ automates the entire process using AI and Data Science, allowing users to upload their files and receive complete business intelligence reports without manually analyzing the data.
+Business Intelligence automates the entire process using AI and Data Science, allowing users to upload their files and receive complete business intelligence reports without manually analyzing the data.
 3. Project Objectives
 The primary objectives are:
 - Build an AI-powered business data analyst.
@@ -70,7 +70,7 @@ The landing page should immediately communicate the platform's value.
 Landing page components:
 
 1. Navigation bar.
-- Logo: InsightIQ
+- Logo: Business Intelligence
 - Home
 - Features
 - How It Works
@@ -510,7 +510,7 @@ Privacy Policy	Explain data handling
 About Us	Explain the platform
 11. User Workflow
 The expected user journey should be extremely simple.
-1. User visits the InsightIQ website.
+1. User visits the Business Intelligence website.
 2. User clicks Start Analyzing.
 3. User uploads an Excel, CSV, PDF, or Word file.
 4. The system validates the uploaded file.
@@ -645,9 +645,9 @@ The project will be considered successful when:
 9. Uploaded datasets are not permanently stored.
 10. The application works reliably on desktop and mobile.
 19. Final Product Vision
-InsightIQ – Your AI-Powered Business Analyst
+Business Intelligence – Your AI-Powered Business Analyst
 
-InsightIQ aims to become an intelligent business analytics assistant that eliminates the complexity of traditional data analysis.
+Business Intelligence aims to become an intelligent business analytics assistant that eliminates the complexity of traditional data analysis.
 
 Instead of hiring a data analyst, spending hours creating Excel reports, or manually building dashboards, a business owner should be able to upload a document and receive a complete understanding of their business data.
 
@@ -682,5 +682,5 @@ Before development begins, the following decisions should be treated as mandator
 
 8. Do not promise absolute privacy without verifying the complete data flow. This includes hosting, temporary storage, AI API processing, logs, and backups.
 
-Recommended positioning: Build InsightIQ as an AI-powered Business Intelligence and Automated Data Science platform, rather than simply an AI chatbot that reads Excel files.
+Recommended positioning: Build Business Intelligence as an AI-powered analytics and Automated Data Science platform, rather than simply an AI chatbot that reads Excel files.
 

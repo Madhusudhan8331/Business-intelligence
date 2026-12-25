@@ -22,7 +22,7 @@ analysis = st.session_state.analysis
 
 if df is None or analysis is None:
     render_page_header(
-        "InsightIQ | Business intelligence",
+        "Business Intelligence | Business intelligence",
         "Your business, in focus.",
         "Upload a supported file to build a dashboard from your actual business data.",
     )
@@ -83,7 +83,7 @@ preferred_measures = [
 measure_options = list(dict.fromkeys(preferred_measures + numeric_columns))
 
 render_page_header(
-    "InsightIQ | Business intelligence",
+    "Business Intelligence | Business intelligence",
     "Business performance.",
     f"{uploaded_name} · {len(df):,} records · {len(df.columns)} fields",
 )

@@ -4,7 +4,7 @@ from utils.ui_theme import render_global_ambience
 
 
 st.set_page_config(
-    page_title="InsightIQ",
+    page_title="Business Intelligence",
     page_icon=":material/insights:",
     layout="wide",
 )
@@ -28,7 +28,7 @@ pages = [
         "app_pages/home.py",
         title="Home",
         icon=":material/home:",
-        help="Discover InsightIQ and start a new business data analysis.",
+        help="Discover Business Intelligence and start a new data analysis.",
     ),
     st.Page(
         "app_pages/analyze.py",

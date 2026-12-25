@@ -12,7 +12,7 @@ from utils.ui_theme import render_page_footer, render_page_header
 
 
 render_page_header(
-    "InsightIQ | Report studio",
+    "Business Intelligence | Report studio",
     "Export your analysis.",
     "Choose a report format to package the current dataset analysis, calculated metrics, and available insights.",
 )

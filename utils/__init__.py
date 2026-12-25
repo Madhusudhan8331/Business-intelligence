@@ -1,1 +1,1 @@
-"""InsightIQ processing helpers."""
+"""Business Intelligence processing helpers."""

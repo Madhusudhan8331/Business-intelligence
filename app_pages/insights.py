@@ -5,7 +5,7 @@ import streamlit as st
 from utils.ui_theme import render_page_footer, render_page_header
 
 render_page_header(
-    "InsightIQ | Intelligence report",
+    "Business Intelligence | Intelligence report",
     "Business insights.",
     "Explore findings and recommendations grounded in the uploaded dataset and its computed statistics.",
 )

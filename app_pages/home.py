@@ -3,7 +3,7 @@ import streamlit as st
 from utils.ui_theme import render_page_footer, render_page_header
 
 render_page_header(
-    "InsightIQ | Intelligence for business",
+    "Business Intelligence | Intelligence for business",
     "Turn your business data into intelligent decisions.",
     "Upload business data to build dashboards, explainable insights, forecasts, and professional reports.",
 )

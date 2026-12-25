@@ -5,7 +5,7 @@ from utils.ui_theme import render_page_footer, render_page_header
 
 
 render_page_header(
-    "InsightIQ | AI assistant",
+    "Business Intelligence | AI assistant",
     "Ask your data.",
     "Ask follow-up questions about the analyzed dataset and get answers grounded in its calculated statistics.",
 )

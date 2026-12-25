@@ -1,6 +1,6 @@
-# InsightIQ
+# Business Intelligence
 
-InsightIQ is a privacy-first, AI-powered business intelligence application built with Streamlit.
+Business Intelligence is a privacy-first, AI-powered analytics application built with Streamlit.
 
 ## Features
 

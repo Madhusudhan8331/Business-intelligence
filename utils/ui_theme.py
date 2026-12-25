@@ -517,7 +517,7 @@ def render_page_footer() -> None:
     st.html(
         """
         <footer class="iq-page-footer">
-          <strong>INSIGHTIQ</strong>
+          <strong>BUSINESS INTELLIGENCE</strong>
           <span>AI-powered business intelligence · Built around your data</span>
         </footer>
         """

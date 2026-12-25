@@ -14,7 +14,7 @@ from utils.ui_theme import render_page_footer, render_page_header
 
 
 render_page_header(
-    "InsightIQ | Predictive analysis",
+    "Business Intelligence | Predictive analysis",
     "Forecast from your data.",
     "Explore deterministic, explainable estimates computed from observed time-series data—not sample or random values.",
 )
